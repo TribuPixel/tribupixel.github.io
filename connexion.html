@@ -22,10 +22,10 @@
 <meta name="theme-color" content="#0b0c10">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff6a3d'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="css/style.css?v=202612051847">
-<script src="js/i18n.js?v=202612051847" defer></script>
-<script src="js/covers.js?v=202612051847" defer></script>
-<script src="js/main.js?v=202612051847" defer></script>
+<link rel="stylesheet" href="css/style.css?v=202612051858">
+<script src="js/i18n.js?v=202612051858" defer></script>
+<script src="js/covers.js?v=202612051858" defer></script>
+<script src="js/main.js?v=202612051858" defer></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -38,8 +38,6 @@
  <div class="auth-main"><div class="auth-box">
   <div class="tabs"><button type="button" data-tab="connexion" data-i18n="auth.tab.login">Connexion</button><button type="button" data-tab="inscription" data-i18n="auth.tab.signup">Inscription</button></div>
   <form data-auth="connexion" autocomplete="off" novalidate>
-   <div class="oauth"><button type="button" class="btn btn-ghost oauth-btn" data-oauth><span class="oauth-ic oauth-g" aria-hidden="true">G</span><span data-i18n="auth.google">Continuer avec Google</span></button><button type="button" class="btn btn-ghost oauth-btn" data-oauth><span class="oauth-ic oauth-d" aria-hidden="true">D</span><span data-i18n="auth.discord">Continuer avec Discord</span></button></div>
-   <div class="sep"><span data-i18n="auth.or">ou</span></div>
    <div class="field"><label for="f1" data-i18n="auth.email">Adresse e-mail</label><input id="f1" type="email" autocomplete="off" placeholder="vous@exemple.com"></div>
    <div class="field"><label for="f2" data-i18n="auth.pass">Mot de passe</label><input id="f2" type="password" autocomplete="new-password" placeholder="••••••••"></div>
    <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center" data-i18n="auth.submit">Se connecter</button>
@@ -47,13 +45,13 @@
    <p class="form-note" data-i18n="auth.forgot">Mot de passe oublié ? Contactez la modération depuis l'adresse liée à votre compte.</p>
   </form>
   <form data-auth="inscription" autocomplete="off" novalidate style="display:none">
-   <div class="oauth"><button type="button" class="btn btn-ghost oauth-btn" data-oauth><span class="oauth-ic oauth-g" aria-hidden="true">G</span><span data-i18n="auth.google">Continuer avec Google</span></button><button type="button" class="btn btn-ghost oauth-btn" data-oauth><span class="oauth-ic oauth-d" aria-hidden="true">D</span><span data-i18n="auth.discord">Continuer avec Discord</span></button></div>
-   <div class="sep"><span data-i18n="auth.or">ou</span></div>
    <div class="field"><label for="f3" data-i18n="auth.code">Code d'invitation</label><input id="f3" type="text" autocomplete="off" placeholder="XXXX-XXXX"></div>
-   <div class="field"><label for="f4" data-i18n="auth.nick">Pseudo de créateur</label><input id="f4" type="text" autocomplete="off"></div>
-   <div class="field"><label for="f5" data-i18n="auth.platform">Plateforme principale</label><select id="f5"><option>YouTube</option><option>Twitch</option><option>TikTok</option><option>Instagram</option><option>Podcast</option><option>LinkedIn</option></select></div>
-   <div class="field"><label for="f6" data-i18n="auth.theme">Thématique principale</label><select id="f6"><option data-i18n="cat.gaming">Gaming</option><option data-i18n="cat.actu">Actu & société</option><option data-i18n="cat.design">Design & art</option><option data-i18n="cat.science">Science & tech</option><option data-i18n="cat.cinema">Cinéma & séries</option><option data-i18n="cat.business">Business & finance</option><option data-i18n="cat.musique">Musique</option><option data-i18n="cat.lifestyle">Lifestyle & beauté</option><option data-i18n="cat.voyage">Voyage</option><option data-i18n="cat.sport">Sport & fitness</option><option data-i18n="cat.cuisine">Cuisine</option><option data-i18n="cat.education">Éducation</option><option data-i18n="cat.survie">Survivalisme & nature</option></select></div>
-   <div class="field"><label for="f7" data-i18n="auth.email">Adresse e-mail</label><input id="f7" type="email" autocomplete="off" placeholder="vous@exemple.com"></div>
+   <div class="field"><label for="f4" data-i18n="auth.nick">Pseudo</label><input id="f4" type="text" autocomplete="off"></div>
+   <div class="field"><label for="f5" data-i18n="auth.role">Je suis</label><select id="f5" data-role><option value="creator" data-i18n="auth.role.creator">Créateur de contenu</option><option value="talent" data-i18n="auth.role.talent">Talent (métier de l'image, du son, de l'écrit…)</option></select></div>
+   <div class="field" data-for="talent" hidden><label data-i18n="auth.trade">Métier principal</label><select><option data-i18n="tal.miniatures">Miniatures & graphisme</option><option data-i18n="tal.photo">Photo & prise de vue</option><option data-i18n="tal.montage">Montage vidéo</option><option data-i18n="tal.motion">Motion & visuels</option><option data-i18n="tal.moderation">Modération & community</option><option data-i18n="tal.son">Son & mixage</option><option data-i18n="tal.com">Pros de la com</option><option data-i18n="tal.ecriture">Scénario & écriture</option><option data-i18n="tal.dev">Développement & outils</option><option data-i18n="tal.voix">Voix-off & doublage</option><option data-i18n="tal.juridique">Juridique & management</option></select></div>
+   <div class="field" data-for="creator"><label data-i18n="auth.platform">Plateforme principale</label><select><option>YouTube</option><option>Twitch</option><option>TikTok</option><option>Instagram</option><option>Podcast</option><option>LinkedIn</option></select></div>
+   <div class="field" data-for="creator"><label data-i18n="auth.theme">Thématique principale</label><select><option data-i18n="cat.gaming">Gaming</option><option data-i18n="cat.actu">Actu & société</option><option data-i18n="cat.design">Design & art</option><option data-i18n="cat.science">Science & tech</option><option data-i18n="cat.cinema">Cinéma & séries</option><option data-i18n="cat.business">Business & finance</option><option data-i18n="cat.musique">Musique</option><option data-i18n="cat.lifestyle">Lifestyle & beauté</option><option data-i18n="cat.voyage">Voyage</option><option data-i18n="cat.sport">Sport & fitness</option><option data-i18n="cat.cuisine">Cuisine</option><option data-i18n="cat.education">Éducation</option><option data-i18n="cat.survie">Survivalisme & nature</option></select></div>
+   <div class="field"><label for="f6" data-i18n="auth.email">Adresse e-mail</label><input id="f6" type="email" autocomplete="off" placeholder="vous@exemple.com"></div>
    <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center" data-i18n="auth.create">Créer mon compte</button>
    <div class="alert" role="alert" data-i18n="auth.closed">Les inscriptions sont actuellement fermées : l'accès se fait uniquement sur invitation d'un membre. Aucune donnée n'a été enregistrée.</div>
    <p class="form-note" data-i18n="auth.needcode">L'inscription nécessite un code d'invitation transmis par un membre.</p>

@@ -323,10 +323,12 @@ function initAuth() {
       }, 900);
     });
   });
-  document.querySelectorAll("[data-oauth]").forEach(b => b.addEventListener("click", () => {
-    const alert = document.querySelector("form[data-auth]:not([style*='none']) .alert");
-    if (alert) alert.classList.add("show");
-  }));
+  document.querySelectorAll("select[data-role]").forEach(sel => {
+    const form = sel.closest("form");
+    const sync = () => form.querySelectorAll("[data-for]").forEach(f => { f.hidden = f.dataset.for !== sel.value; });
+    sel.addEventListener("change", sync);
+    sync();
+  });
 }
 
 function initContact() {

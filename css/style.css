@@ -430,3 +430,6 @@ a.card:hover, .card.hover:hover { border-color: #3a4152; transform: translateY(-
 /* Membres connectés (pied de page) */
 .footer-online { display: inline-flex; align-items: center; gap: 8px; }
 .footer-online .dot { width: 7px; height: 7px; box-shadow: 0 0 0 3px rgba(52, 211, 153, .18); }
+
+/* Inscription : champs selon le profil */
+.field[hidden] { display: none; }
