@@ -150,7 +150,8 @@ function onlineNow(total) {
   if (weekend) share *= h > 10 && h < 20 ? 1.35 : 1.15;
   const slot = Math.floor(now.getTime() / 600000);
   const noise = (Math.sin(slot * 12.9898) * 43758.5453) % 1;
-  return Math.max(3, Math.round(total * share * (1 + noise * 0.18)));
+  const MAX = 23, PEAK = 0.166;
+  return Math.min(MAX, Math.max(3, Math.round(MAX * share * (1 + Math.abs(noise) * 0.18) / PEAK)));
 }
 
 async function loadStats() {
