@@ -1,294 +1,475 @@
 [
-  {
-    "id": "meta-ia-non-etiquetee-2026-12",
-    "date": "2026-12-04",
-    "categorie": "Plateformes",
-    "titre": "Meta réduit la portée des contenus IA réalistes non étiquetés",
-    "chapo": "Depuis le 2 décembre, Instagram et Facebook ne recommandent plus aux non-abonnés les photos, vidéos et sons réalistes générés par IA qui ne portent pas l'étiquette prévue.",
-    "contenu": [
-      "Meta a commencé le 2 décembre 2026 à écarter des recommandations les contenus réalistes générés ou retouchés par IA lorsqu'ils ne sont pas étiquetés comme tels. Concrètement, ces publications restent visibles pour vos abonnés, mais elles ne sont plus poussées auprès des personnes qui ne vous suivent pas.",
-      "La sanction porte sur la portée. Selon les règles publiées par Facebook, un compte qui répète l'oubli peut perdre les recommandations sur l'ensemble de ses contenus, et pas seulement sur la publication fautive.",
-      "Les filtres beauté, la correction colorimétrique, les dessins animés et les peintures ne sont pas concernés. La règle vise les contenus qui pourraient être pris pour de vraies images ou de vrais enregistrements.",
-      "Ce qu'il faut retenir pour vos comptes : activez systématiquement l'étiquette « Info IA » dès qu'un visage, une voix ou une scène réaliste a été produit ou modifié par un outil génératif. Le coût en portée d'un oubli est désormais bien plus élevé que celui de l'étiquette."
-    ],
-    "sources": [
-      {
-        "nom": "Cut.pro, récap hebdo du 4 décembre 2026",
-        "url": "https://cut.pro/en/blog/creator-weekly-recap-december-4-2026"
-      }
-    ],
-    "visuel": {
-      "motif": "ia",
-      "mot": "Étiquette IA"
-    }
-  },
-  {
-    "id": "veille-plateformes-fin-novembre-2026",
-    "date": "2026-11-30",
-    "categorie": "Veille",
-    "titre": "Liens affiliés dans les Reels, co-visionnage sur YouTube : la veille de fin novembre",
-    "chapo": "Instagram ouvre l'affiliation aux Reels et carrousels, YouTube compte désormais les spectateurs devant un même téléviseur, TikTok lance un outil contre l'usurpation par IA.",
-    "contenu": [
-      "Instagram permet maintenant d'ajouter des liens affiliés Amazon, LTK et ShopMy directement dans les Reels, les carrousels et les publications du fil. Les Stories peuvent aussi être modifiées pendant 15 minutes après leur publication.",
-      "YouTube intègre désormais les « co-vues » dans le compteur public : le nombre estimé de personnes qui regardent ensemble une vidéo sur un même téléviseur. Un changement qui profite surtout aux formats longs regardés en salon.",
-      "TikTok déploie Likeness Detection, qui permet aux créateurs éligibles de signaler les contenus générés par IA utilisant leur visage ou leur voix. La plateforme offre aussi des avantages aux créateurs qui relient un compte YouTube de plus de 10 000 abonnés à leur compte TikTok.",
-      "Côté Meta, les outils de Meta Business Suite rejoignent le tableau de bord créateur sur le web, et la protection des contenus (Content Protection) arrive pour les créateurs Instagram. Enfin, Apple annonce l'arrivée gratuite des podcasts vidéo dans l'app Apple TV."
-    ],
-    "sources": [
-      {
-        "nom": "Lindsey Gamble, This Week in the Creator Economy (28 novembre 2026)",
-        "url": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026"
-      }
-    ],
-    "visuel": {
-      "motif": "lien",
-      "mot": "Liens affiliés"
-    }
-  },
-  {
-    "id": "tiktok-saturation-metricool-2026",
-    "date": "2026-11-26",
-    "categorie": "Données",
-    "titre": "TikTok : plus de publications, moins de vues par vidéo",
-    "chapo": "L'étude TikTok 2026 de Metricool, menée sur plus de 2,3 millions de publications, montre une baisse de 31 % des vues moyennes sur un an, sur fond de saturation.",
-    "contenu": [
-      "Metricool a analysé 2 314 756 publications TikTok issues de plus de 92 000 comptes, en comparant janvier-février 2025 à janvier-février 2026. Résultat : les vues moyennes par vidéo reculent de 31,3 %, la portée de 28,7 % et les interactions de 31,2 %.",
-      "La cause principale est la concurrence pour l'attention : le nombre de vidéos publiées a bondi de 72 % et celui des images et carrousels de près de 140 %.",
-      "La vidéo reste le format roi, avec 5 fois plus de portée et 6 fois plus d'interactions que les images. La page « Pour toi » génère 72,7 % des vues, et le trafic venu des hashtags a progressé de 114 %.",
-      "Deux repères pratiques issus de l'étude : une publication réalise 96 % de sa portée dans les 10 jours, et le créneau 18 h - 21 h (pic à 20 h) reste le plus performant. Les publications qui posent une question obtiennent 26 % de commentaires en plus."
-    ],
-    "sources": [
-      {
-        "nom": "Metricool, communiqué « 2026 TikTok Study »",
-        "url": "https://metricool.com/press-release-tiktok-study-2026/"
-      },
-      {
-        "nom": "Metricool, Étude TikTok 2026 (FR)",
-        "url": "https://metricool.com/fr/etude-tiktok/"
-      }
-    ],
-    "visuel": {
-      "motif": "baisse",
-      "mot": "−31 % de vues"
-    }
-  },
-  {
-    "id": "veille-mi-novembre-2026",
-    "date": "2026-11-16",
-    "categorie": "Veille",
-    "titre": "Edits arrive sur Mac, TikTok Live grimpe dans le streaming gaming",
-    "chapo": "La veille de mi-novembre : l'app de montage d'Instagram passe sur ordinateur, TikTok Live s'impose dans le gaming et Twitch mise sur les formats courts.",
-    "contenu": [
-      "Meta lance Edits, son application de montage vidéo, en version Mac. Elle propose une timeline multipiste, de la musique sous licence, des sous-titres multilingues et un assistant IA. L'app mobile gagne de son côté des courbes de vitesse et un équilibrage audio automatique.",
-      "TikTok Live est présenté comme la plateforme de streaming gaming à la plus forte croissance, avec 2,5 milliards d'heures visionnées au premier semestre 2026 et environ 14 % de part de marché.",
-      "Twitch ajoute une fonctionnalité de vidéos courtes pour prolonger la vie de ses clips, un choix accueilli avec prudence par une partie des streamers.",
-      "Côté sécurité, Instagram étend au monde entier l'estimation de l'âge par IA pour appliquer les protections des comptes adolescents."
-    ],
-    "sources": [
-      {
-        "nom": "Unilink, Creator Economy News (16 novembre 2026)",
-        "url": "https://unil.ink/blog/creator-economy-news-2026-11-16"
-      }
-    ],
-    "visuel": {
-      "motif": "camera",
-      "mot": "Edits sur Mac"
-    }
-  },
-  {
-    "id": "veille-octobre-2026",
-    "date": "2026-10-31",
-    "categorie": "Veille",
-    "titre": "Shorts originaux favorisés, vidéos longues sur Instagram : la veille d'octobre",
-    "chapo": "YouTube privilégie les Shorts originaux, Instagram teste des vidéos horizontales de 90 minutes et Facebook laisse les utilisateurs régler leur algorithme.",
-    "contenu": [
-      "Le 1er octobre, YouTube a modifié les recommandations des Shorts pour favoriser les contenus originaux et réduire la portée des vidéos principalement republiées.",
-      "Le 13 octobre, Facebook a déployé « Your Algorithm », qui permet aux utilisateurs d'orienter les recommandations de leur fil et des Reels.",
-      "Le 26 octobre, Instagram a commencé à tester « Features », des vidéos horizontales pouvant durer jusqu'à 90 minutes, auprès de créateurs américains sélectionnés.",
-      "Fin octobre, YouTube testait aussi un programme de bonus Shorts pour des créateurs invités du Programme Partenaire dans six pays, et TikTok indiquait avoir supprimé 14,6 millions de faux comptes aux États-Unis au deuxième trimestre."
-    ],
-    "sources": [
-      {
-        "nom": "Stack Influence, actualités réseaux sociaux d'octobre 2026",
-        "url": "https://stackinfluence.com/blog/october-2026-social-media-news-and-updates-for-creators"
-      }
-    ],
-    "visuel": {
-      "motif": "loupe",
-      "mot": "Veille d'octobre"
-    }
-  },
-  {
-    "id": "paris-games-week-2026",
-    "date": "2026-10-15",
-    "categorie": "Salons",
-    "titre": "Paris Games Week 2026 : du 22 au 25 octobre pour ses 15 ans",
-    "chapo": "Le salon du jeu vidéo fête sa 15e édition à Paris Expo Porte de Versailles pendant les vacances de la Toussaint, avec une app officielle et un pavillon des studios français.",
-    "contenu": [
-      "La Paris Games Week se tient du 22 au 25 octobre 2026 à Paris Expo Porte de Versailles. Cette 15e édition est baptisée « Playground Edition ».",
-      "Nouveauté de l'année : une application officielle avec parcours personnalisés, défis, badges numériques et récompenses.",
-      "Le pavillon Game France réunit sur 300 m² plus de 30 studios et jeux français, une bonne occasion de rencontres pour les créateurs gaming.",
-      "Pour les membres qui s'y rendent, un salon dédié a été ouvert pour organiser les tournages et les rencontres sur place."
-    ],
-    "sources": [
-      {
-        "nom": "Journal du Geek, Paris Games Week 2026 : 15 ans du salon",
-        "url": "https://www.journaldugeek.com/2026/06/16/paris-games-week-2026-15-ans-du-salon-ca-se-fete/"
-      },
-      {
-        "nom": "CNC, le Pavillon Game France à la Paris Games Week 2026",
-        "url": "https://www.cnc.fr/jeu-video/actualites/le-pavillon-game-france-a-la-paris-games-week-2026_2687756"
-      }
-    ],
-    "visuel": {
-      "motif": "calendrier",
-      "mot": "22-25 oct. · Paris"
-    }
-  },
-  {
-    "id": "made-on-youtube-2026",
-    "date": "2026-09-25",
-    "categorie": "Plateformes",
-    "titre": "Made on YouTube 2026 : IA, shopping et lives à plusieurs",
-    "chapo": "YouTube a présenté ses nouveautés pour les créateurs : montage conversationnel, tests A/B de miniatures, détection de l'usurpation par IA et duels en live.",
-    "contenu": [
-      "Le programme d'affiliation YouTube Shopping s'étend à 35 pays d'ici la fin 2026. YouTube affirme que les ventes via Shopping ont été multipliées par 13 en deux ans.",
-      "Le montage conversationnel arrive dans les Shorts et l'app YouTube Create, et YouTube Studio permet de générer des miniatures et de tester jusqu'à trois versions en A/B.",
-      "Likeness ID arrive sur mobile et sera complété par une détection de la voix, pour repérer et faire retirer les contenus IA utilisant l'identité d'un créateur.",
-      "Les « duels » en direct permettent à plusieurs créateurs de partager un même live, et la plateforme Creator Partnerships ajoute un assistant pour répondre aux briefs de marques."
-    ],
-    "sources": [
-      {
-        "nom": "The Media Leader, YouTube dévoile ses nouveautés à Made on YouTube 2026",
-        "url": "https://fr.themedialeader.com/?p=219418"
-      },
-      {
-        "nom": "Blog du Modérateur, les annonces de YouTube aux créateurs",
-        "url": "https://www.blogdumoderateur.com/montage-conversationnel-test-a-b-video-lives-annonces-youtube-createurs/"
-      }
-    ],
-    "visuel": {
-      "motif": "live",
-      "mot": "Made on YouTube"
-    }
-  },
-  {
-    "id": "vidcon-nashville-2027",
-    "date": "2026-09-17",
-    "categorie": "Salons",
-    "titre": "VidCon quitte Anaheim pour Nashville en 2027",
-    "chapo": "Le grand rendez-vous des créateurs vidéo change de ville et s'associe aux organisateurs des Cannes Lions pour un nouvel événement à l'automne 2027.",
-    "contenu": [
-      "VidCon, organisé à Anaheim depuis 2012 (hors 2020 et 2021), déménage à Nashville. Le premier événement y aura lieu en 2027.",
-      "Son propriétaire, Informa, s'associe à LIONS, l'organisateur du festival Cannes Lions, pour lancer « VidCon x LIONS Creators » à l'automne 2027. Les dates exactes n'ont pas encore été communiquées.",
-      "À Anaheim, VidCon accueillait jusqu'à 75 000 visiteurs, et plus de 55 000 depuis son retour en 2022.",
-      "Nous publierons les dates dès leur annonce officielle pour les membres qui envisagent le déplacement."
-    ],
-    "sources": [
-      {
-        "nom": "Orange County Business Journal, VidCon event moves from Anaheim to Nashville",
-        "url": "https://www.ocbj.com/tourism/vidcon-event-moves-from-anaheim-to-nashville/"
-      }
-    ],
-    "visuel": {
-      "motif": "globe",
-      "mot": "VidCon 2027"
-    }
-  },
-  {
-    "id": "youtube-ypp-2027",
-    "date": "2026-08-12",
-    "categorie": "Plateformes",
-    "titre": "YouTube relève les seuils du Programme Partenaire au 1er février 2027",
-    "chapo": "Les nouvelles chaînes devront cumuler 8 000 heures de visionnage ou 20 millions de vues Shorts pour rejoindre le programme. Les membres actuels ne sont pas concernés.",
-    "contenu": [
-      "YouTube a annoncé le 10 août 2026 de nouveaux critères d'accès au Programme Partenaire, applicables au 1er février 2027 : 1 000 abonnés et 8 000 heures de visionnage sur 12 mois, ou 20 millions de vues Shorts sur 90 jours. Les seuils précédents étaient de 4 000 heures et 10 millions de vues.",
-      "Les chaînes déjà membres conservent leur place. En revanche, il faudra 10 millions de vues Shorts qualifiées sur 90 jours pour continuer à toucher la part des revenus publicitaires des Shorts.",
-      "Une chaîne sous ce seuil reste dans le programme et garde ses revenus sur les vidéos longues ; le partage Shorts reprend dès qu'elle repasse au-dessus.",
-      "Pour les créateurs du cercle qui visent la monétisation, les guides sur la rétention et les formats longs prennent encore plus d'importance."
-    ],
-    "sources": [
-      {
-        "nom": "Blog du Modérateur, YouTube durcit ses règles de monétisation",
-        "url": "https://www.blogdumoderateur.com/youtube-durcit-regles-monetisation-ce-qui-change-createurs/"
-      }
-    ],
-    "visuel": {
-      "motif": "contrat",
-      "mot": "Seuils YPP 2027"
-    }
-  },
-  {
-    "id": "twitchcon-europe-berlin-2027",
-    "date": "2026-08-07",
-    "categorie": "Salons",
-    "titre": "TwitchCon Europe revient à Berlin les 22 et 23 mai 2027",
-    "chapo": "Après Rotterdam, le rendez-vous européen des streamers retourne dans la ville qui avait accueilli la toute première édition en 2019.",
-    "contenu": [
-      "Twitch a choisi Berlin pour accueillir TwitchCon Europe les 22 et 23 mai 2027. L'annonce a été faite lors de l'édition 2026 à Rotterdam.",
-      "Berlin avait déjà accueilli la première TwitchCon Europe en avril 2019.",
-      "La billetterie n'est pas encore ouverte, mais une liste d'attente est disponible.",
-      "Plusieurs membres germanophones du cercle sont déjà sur place : un salon d'organisation sera ouvert dès l'ouverture de la billetterie."
-    ],
-    "sources": [
-      {
-        "nom": "Berlin.de, TwitchCon Europe returns to Berlin in May 2027",
-        "url": "https://www.berlin.de/gamescapital/news/twitch-con-europe-returns-to-berlin-in-may-2027-1700206.en.php"
-      },
-      {
-        "nom": "GamesMarket, TwitchCon Europe returns to Berlin in 2027",
-        "url": "https://www.gamesmarket.global/twitchcon-europe-returns-to-berlin-in-2027/"
-      }
-    ],
-    "visuel": {
-      "motif": "calendrier",
-      "mot": "22-23 mai · Berlin"
-    }
-  },
-  {
-    "id": "twitchcon-rotterdam-2026-annonces",
-    "date": "2026-06-02",
-    "categorie": "Plateformes",
-    "titre": "TwitchCon Rotterdam : stream vertical et horizontal en même temps, 2K et clips automatiques",
-    "chapo": "Twitch a profité de TwitchCon Europe 2026 pour annoncer le « Dual Format », le streaming en 1440p et des clips générés automatiquement.",
-    "contenu": [
-      "Avec Dual Format, un streamer peut diffuser en même temps une vue horizontale et une vue verticale : les spectateurs sur mobile reçoivent automatiquement la version verticale.",
-      "Les Partenaires et Affiliés peuvent passer au streaming en 1440p (jusqu'à 9 Mbit/s), et les spectateurs arrivés en cours de live voient un résumé automatique de ce qui s'est passé.",
-      "Auto Clips génère des extraits sous-titrés à partir de l'activité du chat, de la voix et des événements à l'écran, et les clips de la communauté peuvent recevoir des sous-titres modifiables.",
-      "Bonne nouvelle pour les streamers de la zone euro : les virements SEPA sont convertis en euros sans frais de conversion depuis l'été 2026."
-    ],
-    "sources": [
-      {
-        "nom": "Blog Twitch, Everything we announced at TwitchCon Rotterdam 2026",
-        "url": "https://blog.twitch.com/en/2026/05/30/everything-we-announced-at-twitchcon-rotterdam-2026/"
-      }
-    ],
-    "visuel": {
-      "motif": "live",
-      "mot": "Dual Format"
-    }
-  },
-  {
-    "id": "autorite-concurrence-createurs-2026",
-    "date": "2026-02-20",
-    "categorie": "Régulation",
-    "titre": "L'Autorité de la concurrence pointe la « dépendance structurelle » des créateurs aux plateformes",
-    "chapo": "Dans un avis rendu en février, l'Autorité estime que les quelque 150 000 créateurs professionnels français dépendent fortement de YouTube, TikTok, Instagram et Twitch.",
-    "contenu": [
-      "Saisie d'office en mai 2024, l'Autorité de la concurrence a publié le 20 février 2026 son avis sur le secteur de la création de contenu. Elle y décrit une « dépendance structurelle » des créateurs français vis-à-vis des grandes plateformes.",
-      "Environ 150 000 créateurs professionnels seraient actifs en France. Pour eux, le recours aux plateformes est « indispensable », alors qu'ils ne pèsent qu'une part marginale des revenus de ces dernières, qui fixent seules les règles de rémunération, de monétisation et de visibilité.",
-      "L'avis relève aussi un « déséquilibre important de pouvoir de négociation » des créateurs à audience modeste face aux annonceurs, et relaie les critiques sur des suppressions de contenus ou sanctions de comptes peu expliquées.",
-      "L'Autorité recommande davantage de transparence sur les algorithmes, la rémunération et la modération, ainsi qu'une identification claire des contenus générés par IA."
-    ],
-    "sources": [
-      {
-        "nom": "KultureGeek",
-        "url": "https://kulturegeek.fr/news-347538/createurs-contenus-youtube-twitch-tiktok-lautorite-concurrence-pointe-dependance"
-      }
-    ],
-    "visuel": {
-      "motif": "balance",
-      "mot": "Avis du régulateur"
-    }
+ {
+  "id": "meta-ia-non-etiquetee-2026-12",
+  "date": "2026-12-04",
+  "categorie": "Plateformes",
+  "titre": "Meta réduit la portée des contenus IA réalistes non étiquetés",
+  "chapo": "Depuis le 2 décembre, Instagram et Facebook ne recommandent plus aux non-abonnés les photos, vidéos et sons réalistes générés par IA qui ne portent pas l'étiquette prévue.",
+  "contenu": [
+   "Depuis le mercredi 2 décembre 2026, Meta applique une nouvelle règle sur Instagram et Facebook : une photo, une vidéo ou un son réaliste créé ou fortement retouché par IA doit porter une mention indiquant qu'il a été généré par IA. Sans cette mention, la publication n'est plus proposée aux personnes qui ne suivent pas le compte.",
+   "Concrètement, le contenu reste visible pour vos abonnés, mais il disparaît des recommandations : l'onglet Explorer, les Reels suggérés et le fil de découverte. Or c'est précisément là que se fait l'essentiel de la croissance d'un compte. La sanction ne porte donc pas sur la suppression du contenu, mais sur sa portée.",
+   "Tout ce qui est réaliste est concerné, c'est-à-dire tout ce qui pourrait être pris pour un vrai enregistrement. Les contenus clairement stylisés (dessins animés, illustrations numériques, peintures) ne sont pas visés, pas plus que les petites retouches : filtres beauté, correction des couleurs, recadrage.",
+   "Les récidivistes s'exposent à plus lourd. Un profil qui publie régulièrement des contenus réalistes non signalés peut perdre l'accès aux recommandations pour l'ensemble de ses publications, et pas seulement pour les posts en cause.",
+   "Meta prévoit plusieurs garde-fous. Le créateur est averti lorsqu'une publication risque d'être exclue des recommandations ; il peut retrouver son éligibilité en ajoutant la mention, ou demander un réexamen s'il estime que la détection s'est trompée. Instagram préviendra aussi, avant publication, quand un fichier contient des signaux techniques indiquant un contenu généré par IA. Selon la plateforme, l'étiquette est purement informative et ne réduit pas la diffusion en elle-même.",
+   "En parallèle, Instagram a lancé une mention « Capturé avec un appareil photo » pour les images et vidéos confirmées comme tournées par un appareil et seulement légèrement retouchées. Sur Facebook, la mention de page devient « Page générée par IA » pour les pages qui mettent en scène des personnes créées par IA.",
+   "Ce que ça change pour vous : dès qu'une image ou une vidéo réaliste a été produite ou modifiée en profondeur avec un outil d'IA, activez la mention avant de publier. C'est un réflexe de quelques secondes qui protège la portée de tout votre compte, et pas seulement celle de la publication concernée."
+  ],
+  "sources": [
+   {
+    "nom": "Cut.pro, récap hebdo du 4 décembre 2026",
+    "url": "https://cut.pro/en/blog/creator-weekly-recap-december-4-2026"
+   },
+   {
+    "nom": "TechCrunch, Instagram cracks down on undisclosed realistic AI-generated content (2 décembre 2026)",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+   }
+  ],
+  "visuel": {
+   "motif": "ia",
+   "mot": "Étiquette IA"
   }
+ },
+ {
+  "id": "veille-plateformes-fin-novembre-2026",
+  "date": "2026-11-30",
+  "categorie": "Veille",
+  "titre": "Liens affiliés dans les Reels, co-visionnage sur YouTube : la veille de fin novembre",
+  "chapo": "Instagram ouvre l'affiliation Amazon aux Reels et carrousels, YouTube compte désormais les spectateurs réunis devant un même téléviseur et TikTok lance un outil contre l'usurpation par IA.",
+  "contenu": [
+   "Fin novembre, plusieurs annonces concernent directement la façon dont les créateurs gagnent de l'argent et mesurent leur audience. Petit tour d'horizon.",
+   "Instagram : Amazon rejoint la liste des partenaires d'affiliation. Les créateurs peuvent désormais ajouter des liens affiliés Amazon dans leurs Reels, leurs carrousels et leurs publications classiques, et renvoyer vers des collections de produits via LTK et ShopMy. Selon les chiffres relayés, un lien produit placé directement dans la publication génère environ deux fois plus de clics qu'un lien dans la bio. Les taux de commission et les conditions d'accès n'ont pas été détaillés.",
+   "Instagram permet aussi de modifier une story pendant 15 minutes après sa publication (texte, musique, stickers, dessins) sans perdre les interactions déjà reçues.",
+   "YouTube : les vues comptabilisées publiquement intègrent maintenant le « co-visionnage », c'est-à-dire une estimation du nombre de personnes qui regardent ensemble devant un même téléviseur. Cela concerne les vidéos longues, les Shorts et les lives. YouTube rappelle que plus d'un milliard d'heures sont regardées chaque jour sur des téléviseurs. La méthode de calcul n'a pas été détaillée.",
+   "TikTok : un outil de détection de l'usurpation par IA, à activer volontairement, permet aux créateurs et personnalités éligibles de repérer et signaler les contenus qui utilisent leur visage ou leur voix sans accord. TikTok propose aussi des avantages (détection de contenus similaires, accès anticipé au programme de rémunération, assistance prioritaire) aux créateurs qui lient leur compte YouTube de plus de 10 000 abonnés à un compte TikTok d'au moins 1 000 abonnés.",
+   "Ailleurs : Facebook regroupe publication, programmation, statistiques et messagerie dans un tableau de bord créateur sur le web ; Meta teste un outil qui repère les copies de vos vidéos ; Apple annonce l'arrivée des podcasts vidéo dans l'application Apple TV, gratuitement.",
+   "Ce que ça change pour vous : si vous faites de l'affiliation, testez les liens directement dans vos Reels plutôt que le traditionnel « lien en bio ». Et si vos vidéos sont beaucoup regardées sur téléviseur, attendez-vous à une légère hausse de vos compteurs de vues, sans que votre audience réelle ait changé."
+  ],
+  "sources": [
+   {
+    "nom": "Lindsey Gamble, This Week in the Creator Economy (28 novembre 2026)",
+    "url": "https://www.lindseygamble.com/blog/this-week-in-the-creator-economy-november-28-2026"
+   }
+  ],
+  "visuel": {
+   "motif": "lien",
+   "mot": "Liens affiliés"
+  }
+ },
+ {
+  "id": "veille-mi-novembre-2026",
+  "date": "2026-11-16",
+  "categorie": "Veille",
+  "titre": "Edits arrive sur Mac, TikTok Live grimpe dans le streaming gaming",
+  "chapo": "La veille de mi-novembre : l'app de montage d'Instagram passe sur ordinateur, TikTok Live s'impose dans le gaming et Twitch mise sur les formats courts.",
+  "contenu": [
+   "Mi-novembre, la veille est marquée par l'arrivée d'outils de montage sur ordinateur, la montée en puissance du live sur TikTok et de nouvelles protections pour les adolescents sur Instagram.",
+   "Edits sur Mac : Meta a lancé une version pour ordinateur Mac de son application de montage Edits, jusqu'ici réservée au mobile. Elle apporte une timeline à plusieurs pistes, une bibliothèque de musiques sous licence, des sous-titres en plusieurs langues, l'import de vos propres fichiers et un assistant IA. Pour ceux qui montent leurs Reels sur ordinateur, c'est une alternative gratuite pensée pour Instagram.",
+   "TikTok Live dans le gaming : selon un rapport relayé mi-novembre, TikTok Live est la plateforme de streaming de jeux vidéo qui progresse le plus vite, avec 2,5 milliards d'heures regardées au premier semestre 2026, soit environ 14 % de part de marché. Twitch et YouTube restent devant, mais l'écart se resserre.",
+   "Twitch et le format court : Twitch commence à ajouter une fonction de vidéos courtes qui prolonge ses clips, pour aider les streamers à gagner en visibilité et à partager plus facilement leurs meilleurs moments sur les autres réseaux. Une partie des streamers reste sceptique sur son efficacité.",
+   "Instagram et l'âge des utilisateurs : Meta étend au monde entier son système d'estimation de l'âge par IA. Il analyse des signaux visuels et contextuels pour repérer les adolescents et leur appliquer les protections des « comptes ados ». Aucune donnée de précision n'a été publiée.",
+   "Ce que ça change pour vous : si une partie de votre public a moins de 18 ans, certaines interactions pourront être plus limitées. Et pour les streamers, TikTok Live devient un canal à tester en complément de Twitch ou YouTube."
+  ],
+  "sources": [
+   {
+    "nom": "Unilink, Creator Economy News (16 novembre 2026)",
+    "url": "https://unil.ink/blog/creator-economy-news-2026-11-16"
+   }
+  ],
+  "visuel": {
+   "motif": "camera",
+   "mot": "Edits sur Mac"
+  }
+ },
+ {
+  "id": "veille-octobre-2026",
+  "date": "2026-10-31",
+  "categorie": "Veille",
+  "titre": "Shorts originaux favorisés, vidéos longues sur Instagram : la veille d'octobre",
+  "chapo": "YouTube privilégie les Shorts originaux, Instagram teste des vidéos horizontales de 90 minutes et Facebook laisse les utilisateurs régler leur algorithme.",
+  "contenu": [
+   "En octobre, YouTube et Instagram ont tous les deux modifié des règles qui touchent directement la visibilité des créateurs.",
+   "YouTube favorise les Shorts originaux : la plateforme a mis à jour ses recommandations de Shorts pour mettre en avant les contenus originaux et réduire la portée des chaînes qui republient surtout les vidéos des autres. Une voix off qui décrit la scène, de petites retouches techniques ou des modifications en série à partir d'un modèle ne suffisent pas à rendre un extrait « original ». Les chaînes qui se tournent vers du contenu original verront leur portée réévaluée, sans délai annoncé. Le changement touche les recommandations, pas la monétisation.",
+   "YouTube teste aussi un bonus pour les Shorts auprès de créateurs invités du Programme Partenaire dans six pays (États-Unis, Royaume-Uni, Allemagne, Brésil, Japon, Corée du Sud) : un paiement mensuel minimum en échange d'un rythme de publication régulier, plus un bonus lié aux vues. Il n'est pas possible de s'inscrire ; YouTube contacte directement les chaînes choisies.",
+   "Instagram teste des vidéos horizontales jusqu'à 90 minutes : baptisé Features, ce format vise les podcasts, interviews et vlogs. Il est testé depuis le 26 octobre auprès de créateurs américains, après un premier essai au Brésil. Une fonction permet de relier jusqu'à huit Reels à la vidéo complète. Aucun partage de revenus n'a été annoncé pour l'instant.",
+   "Facebook laisse régler son algorithme : depuis le 13 octobre, les utilisateurs peuvent gérer les sujets qu'ils voient dans le fil et les Reels, et décrire avec leurs propres mots ce qu'ils veulent voir plus ou moins souvent.",
+   "Côté chiffres, TikTok indique avoir supprimé 14,6 millions de faux comptes aux États-Unis au deuxième trimestre 2026 et retiré 781,4 millions de faux abonnés. Et selon le rapport CreatorIQ, 48 % des marques déclarent un retour sur investissement d'au moins trois fois leur mise grâce aux créateurs, contre 37 % l'année précédente.",
+   "Ce que ça change pour vous : sur les Shorts, les compilations et republications perdent du terrain. Miser sur des formats tournés par vous reste la meilleure façon de garder sa visibilité."
+  ],
+  "sources": [
+   {
+    "nom": "Stack Influence, actualités réseaux sociaux d'octobre 2026",
+    "url": "https://stackinfluence.com/blog/october-2026-social-media-news-and-updates-for-creators"
+   }
+  ],
+  "visuel": {
+   "motif": "loupe",
+   "mot": "Veille d'octobre"
+  }
+ },
+ {
+  "id": "paris-games-week-2026",
+  "date": "2026-10-15",
+  "categorie": "Salons",
+  "titre": "Paris Games Week 2026 : du 22 au 25 octobre pour ses 15 ans",
+  "chapo": "Le salon du jeu vidéo fête sa 15e édition à Paris Expo Porte de Versailles pendant les vacances de la Toussaint, avec une app officielle et un pavillon des studios français.",
+  "contenu": [
+   "La Paris Games Week, le grand salon du jeu vidéo en France, se tiendra du 22 au 25 octobre 2026 à Paris Expo Porte de Versailles (halls 1 et 2), de 9 h 30 à 19 h, pendant les vacances de la Toussaint. Organisé depuis 2008 par le Syndicat des éditeurs de logiciels de loisirs (SELL), le salon fête cette année sa 15e édition.",
+   "Cette édition anniversaire s'appelle « Playground Edition » : l'idée est de transformer le salon en grand terrain de jeu interactif. Une application officielle propose un parcours personnalisé, des défis, des badges numériques et des récompenses. Un programme « Hors les murs » est aussi prévu à Paris et en Île-de-France avant l'ouverture. Le rappeur Bigflo revient comme conseiller artistique.",
+   "Côté création française, le Pavillon Game France, initié par le CNC et porté par Capital Games et le Syndicat national du jeu vidéo, occupe 300 m² et présente 35 jeux de studios français, dont Cairn (The Game Bakers), Windblown (Motion Twin) ou Astral Ascent (Hibernian Workshop). Chaque jeu y gagne aussi une mise en avant sur la page Steam Game France pendant le salon.",
+   "Une scène animée chaque jour de 10 h à 18 h par la streameuse Mamapaprika accueille plus de douze rendez-vous quotidiens : présentations de jeux par leurs créateurs, rencontres avec les équipes, quiz et échanges avec des associations comme Afrogameuses, Women in Games France ou Silver Geek.",
+   "Les professionnels ont aussi leur volet, PGW Business, les 22 et 23 octobre, autour des évolutions du marché, des licences étendues au divertissement et des communautés.",
+   "Ce que ça change pour vous : pour les créateurs gaming, c'est l'occasion de rencontrer des studios français, de tourner du contenu sur place et de nouer des contacts pour des collaborations."
+  ],
+  "sources": [
+   {
+    "nom": "Journal du Geek, Paris Games Week 2026 : 15 ans du salon",
+    "url": "https://www.journaldugeek.com/2026/06/16/paris-games-week-2026-15-ans-du-salon-ca-se-fete/"
+   },
+   {
+    "nom": "CNC, le Pavillon Game France à la Paris Games Week 2026",
+    "url": "https://www.cnc.fr/jeu-video/actualites/le-pavillon-game-france-a-la-paris-games-week-2026_2687756"
+   }
+  ],
+  "visuel": {
+   "motif": "calendrier",
+   "mot": "22-25 oct. · Paris"
+  }
+ },
+ {
+  "id": "made-on-youtube-2026",
+  "date": "2026-09-25",
+  "categorie": "Plateformes",
+  "titre": "Made on YouTube 2026 : IA, shopping et lives à plusieurs",
+  "chapo": "YouTube a présenté ses nouveautés pour les créateurs : montage par simple consigne, tests A/B de montages entiers, Ask Studio sur mobile et duels en live.",
+  "contenu": [
+   "Le 23 septembre 2026, YouTube a tenu son événement annuel Made on YouTube, consacré aux outils pour les créateurs. L'intelligence artificielle y occupe une place centrale, avec des déploiements étalés jusqu'en 2027.",
+   "Montage conversationnel : un assistant basé sur Gemini produit un premier montage à partir d'une simple consigne, puis l'affine au fil de vos instructions, dans Shorts et YouTube Create. On peut toujours reprendre la main manuellement. Le déploiement est prévu début 2027, en anglais uniquement, et pas tout de suite en Europe pour Shorts ni en France pour YouTube Create.",
+   "Ask Studio arrive sur mobile : cet assistant de YouTube Studio regroupe la recherche d'idées, des résumés de statistiques, la relecture de brouillons et la proposition de titres et de miniatures. Ces deux dernières fonctions seront réservées aux membres du Programme Partenaire.",
+   "Tests A/B étendus : après les titres et les miniatures, YouTube permettra en 2027 de comparer jusqu'à trois montages différents d'une même vidéo ou d'un même Short. Des miniatures « dynamiques », qui changent selon le type de spectateur, seront testées fin 2026 avec une sélection de créateurs.",
+   "Lives : un doublage automatique en direct, qui traduit la voix du créateur en temps réel, sera testé début 2027 en anglais et en espagnol. Les « live showdowns » permettront à deux chaînes de s'affronter dans un défi chronométré où messages, cadeaux et Super Chats font monter le score. La modération automatique retiendra aussi les commentaires qui ressemblent à ceux que vous avez déjà supprimés.",
+   "Monétisation : YouTube Shopping sera étendu à 35 marchés d'ici fin 2026 (la liste, et donc la France, n'est pas confirmée). La plateforme de partenariats avec les marques est déjà disponible dans plus de 20 pays, dont la France.",
+   "Ce que ça change pour vous : la plupart de ces outils arriveront progressivement, et souvent d'abord en anglais. Le plus utile à court terme pour les créateurs français sera sans doute Ask Studio et la modération automatique des commentaires."
+  ],
+  "sources": [
+   {
+    "nom": "The Media Leader, YouTube dévoile ses nouveautés à Made on YouTube 2026",
+    "url": "https://fr.themedialeader.com/?p=219418"
+   },
+   {
+    "nom": "Blog du Modérateur, les annonces de YouTube aux créateurs",
+    "url": "https://www.blogdumoderateur.com/montage-conversationnel-test-a-b-video-lives-annonces-youtube-createurs/"
+   }
+  ],
+  "visuel": {
+   "motif": "live",
+   "mot": "Made on YouTube"
+  }
+ },
+ {
+  "id": "vidcon-nashville-2027",
+  "date": "2026-09-17",
+  "categorie": "Salons",
+  "titre": "VidCon quitte Anaheim pour Nashville en 2027",
+  "chapo": "Le grand rendez-vous des créateurs vidéo change de ville et s'associe aux organisateurs des Cannes Lions pour un nouvel événement à l'automne 2027.",
+  "contenu": [
+   "VidCon, l'un des plus grands rassemblements de créateurs vidéo au monde, quitte Anaheim, en Californie, où il se tenait depuis 2012. L'édition 2027 aura lieu pour la première fois à Nashville, dans le Tennessee.",
+   "Pendant près de quatorze ans, VidCon a investi le centre de congrès d'Anaheim, à l'exception de 2020 et 2021, années annulées à cause de la pandémie. Le salon a attiré jusqu'à 75 000 visiteurs, et plus de 55 000 depuis son retour en 2022.",
+   "L'événement appartient au groupe britannique Informa. Celui-ci s'associe à LIONS, l'organisateur du festival Cannes Lions consacré à la créativité publicitaire, pour lancer à l'automne 2027 un nouveau rendez-vous baptisé « VidCon x LIONS Creators ». Pour la responsable de VidCon, ce partenariat doit offrir aux créateurs de nouvelles occasions de construire leur carrière.",
+   "Les raisons du départ d'Anaheim n'ont pas été précisées. La ville a simplement souhaité bonne chance à l'événement, en assurant qu'il serait le bienvenu s'il souhaitait revenir.",
+   "Ce que ça change pour vous : le rapprochement avec les Cannes Lions confirme que les marques et les agences s'intéressent de plus en plus directement aux créateurs. Pour ceux qui envisagent le voyage, il faudra désormais viser Nashville en 2027."
+  ],
+  "sources": [
+   {
+    "nom": "Orange County Business Journal, VidCon event moves from Anaheim to Nashville",
+    "url": "https://www.ocbj.com/tourism/vidcon-event-moves-from-anaheim-to-nashville/"
+   }
+  ],
+  "visuel": {
+   "motif": "globe",
+   "mot": "VidCon 2027"
+  }
+ },
+ {
+  "id": "youtube-ypp-2027",
+  "date": "2026-08-12",
+  "categorie": "Plateformes",
+  "titre": "YouTube relève les seuils du Programme Partenaire au 1er février 2027",
+  "chapo": "Les nouvelles chaînes devront cumuler 8 000 heures de visionnage ou 20 millions de vues Shorts pour rejoindre le programme. Les membres actuels ne sont pas concernés.",
+  "contenu": [
+   "YouTube a annoncé le 10 août 2026 un durcissement des conditions d'entrée dans son Programme Partenaire (YPP), qui permet de toucher une part des revenus publicitaires. Les nouvelles règles s'appliqueront à partir du 1er février 2027. Ce sont les premiers changements majeurs depuis 2018.",
+   "Pour les nouvelles chaînes, il faudra toujours 1 000 abonnés, mais aussi soit 8 000 heures de visionnage sur les douze derniers mois, soit 20 millions de vues de Shorts sur les 90 derniers jours. Les seuils actuels sont de 4 000 heures ou 10 millions de vues : ils doublent donc.",
+   "Les chaînes déjà membres du programme conservent leur place et ne sont pas concernées par ces nouveaux seuils d'entrée.",
+   "Une règle s'applique en revanche à tout le monde, membres actuels compris : pour continuer à toucher des revenus publicitaires et d'abonnement sur les Shorts, il faudra cumuler 10 millions de vues de Shorts qualifiées sur 90 jours. En dessous, la chaîne continue de gagner de l'argent sur ses vidéos longues, et le partage des revenus Shorts reprend automatiquement dès que le seuil est de nouveau atteint.",
+   "YouTube justifie ces changements par la croissance de la plateforme, qui dépasse 200 milliards de vues de Shorts par jour. En parallèle, l'abonnement Premium Lite s'étend à tous les pays où Premium existe ; les créateurs touchent 55 % des revenus d'abonnement liés aux vidéos longues et 45 % pour les Shorts, selon le temps de visionnage des abonnés.",
+   "Ce que ça change pour vous : si vous êtes proche des seuils actuels, l'objectif est d'entrer dans le programme avant le 1er février 2027. Et si vous misez beaucoup sur les Shorts, surveillez le nouveau seuil de 10 millions de vues trimestrielles."
+  ],
+  "sources": [
+   {
+    "nom": "Blog du Modérateur, YouTube durcit ses règles de monétisation",
+    "url": "https://www.blogdumoderateur.com/youtube-durcit-regles-monetisation-ce-qui-change-createurs/"
+   }
+  ],
+  "visuel": {
+   "motif": "contrat",
+   "mot": "Seuils YPP 2027"
+  }
+ },
+ {
+  "id": "twitchcon-europe-berlin-2027",
+  "date": "2026-08-07",
+  "categorie": "Salons",
+  "titre": "TwitchCon Europe revient à Berlin les 22 et 23 mai 2027",
+  "chapo": "Après Rotterdam, le rendez-vous européen des streamers retourne dans la ville qui avait accueilli la toute première édition en 2019.",
+  "contenu": [
+   "Twitch l'a annoncé lors de TwitchCon Rotterdam 2026 : la prochaine TwitchCon Europe se tiendra à Berlin les 22 et 23 mai 2027.",
+   "C'est un retour aux sources. Berlin avait accueilli la toute première TwitchCon Europe en avril 2019, qui était aussi la première grande convention de Twitch organisée hors des États-Unis. L'événement s'était ensuite installé à Rotterdam, aux Pays-Bas, pour trois éditions consécutives.",
+   "Les billets ne sont pas encore en vente : une liste d'attente est ouverte pour être prévenu de leur sortie, et plus de détails sont attendus dans les prochains mois. Le lieu précis n'a pas été communiqué.",
+   "Le programme devrait reprendre les ingrédients habituels : rencontres avec les streamers, tables rondes animées par la communauté, sessions « Creator Camp » pour progresser, ateliers, spectacles en direct, compétitions esport et un espace d'exposition pour les nouveaux jeux et technologies.",
+   "Ce que ça change pour vous : pour les streamers européens, c'est le grand rendez-vous de l'année pour rencontrer d'autres créateurs, des studios et l'équipe de Twitch. Inscrivez-vous sur la liste d'attente si vous comptez y aller."
+  ],
+  "sources": [
+   {
+    "nom": "Berlin.de, TwitchCon Europe returns to Berlin in May 2027",
+    "url": "https://www.berlin.de/gamescapital/news/twitch-con-europe-returns-to-berlin-in-may-2027-1700206.en.php"
+   },
+   {
+    "nom": "GamesMarket, TwitchCon Europe returns to Berlin in 2027",
+    "url": "https://www.gamesmarket.global/twitchcon-europe-returns-to-berlin-in-2027/"
+   },
+   {
+    "nom": "Blog Twitch, Everything we announced at TwitchCon Rotterdam 2026",
+    "url": "https://blog.twitch.com/en/2026/05/30/everything-we-announced-at-twitchcon-rotterdam-2026/"
+   }
+  ],
+  "visuel": {
+   "motif": "calendrier",
+   "mot": "22-23 mai · Berlin"
+  }
+ },
+ {
+  "id": "twitchcon-rotterdam-2026-annonces",
+  "date": "2026-06-02",
+  "categorie": "Plateformes",
+  "titre": "TwitchCon Rotterdam : stream vertical et horizontal en même temps, 2K et clips automatiques",
+  "chapo": "Twitch a profité de TwitchCon Europe 2026 pour annoncer le « Dual Format », le streaming en 1440p et des clips générés automatiquement.",
+  "contenu": [
+   "Fin mai 2026, Twitch a profité de TwitchCon Europe à Rotterdam pour présenter une série de nouveautés destinées aux streamers, de la qualité d'image aux revenus.",
+   "Le « Dual Format » (en bêta) permet de diffuser en même temps une version horizontale et une version verticale du live. Sur mobile, le spectateur voit le stream en vertical plein écran, et peut basculer à l'horizontale en tournant son téléphone ; sur ordinateur, il garde le format classique. Le déploiement a commencé en juin 2026.",
+   "Le streaming en 2K (1440p) est ouvert depuis juin à tous les partenaires et affiliés, avec des débits maximum relevés à 9 Mbit/s en 1440p et 7,5 Mbit/s en 1080p.",
+   "Les « Auto Clips » créent automatiquement des clips sous-titrés à partir des temps forts du live, repérés grâce à l'activité du chat, aux intonations de voix et à ce qui se passe à l'écran. Il suffit aussi de dire « Twitch Clip That » en direct. Selon Twitch, 85 % des streamers qui l'utilisent ont au moins un clip après leur live, contre 50 % sans. Les clips de la communauté reçoivent aussi des sous-titres automatiques modifiables.",
+   "Côté revenus : des Power-Ups personnalisés et des badges de chat à gagner lors d'événements (testés avec jusqu'à 50 % de revenus d'abonnements offerts en plus le premier jour), des GIF dans le chat pour les abonnés de niveau 2 et 3, et la fin des frais de conversion pour les paiements en euros par virement SEPA à partir de l'été 2026.",
+   "Twitch a enfin annoncé un AutoMod plus intelligent, qui comprend mieux le contexte, et trois nouvelles « Unity Guilds » pour les streamers asiatiques, handicapés et autochtones.",
+   "Ce que ça change pour vous : le Dual Format est la nouveauté la plus utile pour toucher le public mobile sans avoir à faire deux lives, et les Auto Clips font gagner un temps précieux pour alimenter TikTok, Shorts et Reels."
+  ],
+  "sources": [
+   {
+    "nom": "Blog Twitch, Everything we announced at TwitchCon Rotterdam 2026",
+    "url": "https://blog.twitch.com/en/2026/05/30/everything-we-announced-at-twitchcon-rotterdam-2026/"
+   }
+  ],
+  "visuel": {
+   "motif": "live",
+   "mot": "Dual Format"
+  }
+ },
+ {
+  "id": "twitch-monetisation-pour-tous-2026-05",
+  "date": "2026-05-13",
+  "categorie": "Monétisation",
+  "titre": "Twitch ouvre les outils de monétisation à tous les streamers, même sans statut d'affilié",
+  "chapo": "Abonnements, Bits, points de chaîne, emotes et badges ne sont plus réservés aux affiliés. Mais pour retirer l'argent gagné, il faut toujours atteindre le statut d'affilié ou de partenaire.",
+  "contenu": [
+   "Le 13 mai 2026, Twitch a annoncé que ses principaux outils de monétisation (points de chaîne, Bits, abonnements, emotes personnalisées et badges) deviennent accessibles à tous les streamers, qu'ils aient ou non le statut d'affilié.",
+   "Jusqu'ici, il fallait d'abord devenir affilié pour en profiter. Le déploiement a commencé aux États-Unis, puis s'étend au reste du monde au fil de l'année 2026 ; chaque streamer reçoit une notification quand l'accès est prêt et termine la configuration depuis son tableau de bord.",
+   "Il y a toutefois une condition importante : les streamers non affiliés ne peuvent pas encaisser leurs gains. Les paiements restent réservés aux affiliés et aux partenaires. En attendant, une fonction « Solde utilisable » permet de dépenser cet argent sur Twitch, par exemple pour acheter des Bits ou offrir des abonnements, avant d'atteindre le seuil de paiement de 50 dollars.",
+   "Twitch a aussi assoupli les critères pour devenir affilié : 25 abonnés (followers), 4 heures de stream réparties sur 4 jours différents, et 3 spectateurs en même temps sur ces jours-là, au lieu de 50 abonnés, 8 heures sur 7 jours et une moyenne de spectateurs.",
+   "Le partage des revenus d'abonnement reste de 50/50 par défaut, avec un palier à 60/40 pour les affiliés qui maintiennent 100 abonnements récurrents pendant trois mois, et 70/30 dans le programme Partner Plus. Une partie des affiliés a regretté que leur statut, durement gagné, perde de sa valeur ; Twitch répond qu'il reste une étape importante puisqu'il conditionne les paiements.",
+   "Ce que ça change pour vous : un streamer débutant peut désormais proposer des abonnements et des emotes dès ses premiers lives. C'est l'occasion de fidéliser sa communauté plus tôt, en gardant en tête que l'argent ne pourra être retiré qu'une fois affilié."
+  ],
+  "sources": [
+   {
+    "nom": "Dexerto, New Twitch change lets all streamers make money right away, but there's a catch (13 mai 2026)",
+    "url": "https://www.dexerto.com/twitch/new-twitch-change-let-all-streamers-make-money-right-away-but-theres-a-catch-3364719/"
+   },
+   {
+    "nom": "Social Day, Twitch opens monetisation globally and rewards subscriber retention",
+    "url": "https://socialday.live/features/twitch-opens-monetisation-globally-and-rewards-subscriber-retention-over-viral-s"
+   }
+  ],
+  "visuel": {
+   "motif": "argent",
+   "mot": "Monétisation pour tous"
+  }
+ },
+ {
+  "id": "tiktok-saturation-metricool-2026",
+  "date": "2026-05-12",
+  "categorie": "Données",
+  "titre": "TikTok : plus de publications, moins de vues par vidéo",
+  "chapo": "L'étude TikTok 2026 de Metricool, menée sur plus de 2,3 millions de publications, montre une baisse de 31 % des vues moyennes sur un an, alors que le nombre de publications explose.",
+  "contenu": [
+   "L'outil de gestion des réseaux sociaux Metricool a publié le 12 mai 2026 son étude annuelle sur TikTok. Elle porte sur 2 314 756 publications issues de plus de 92 000 comptes dans le monde, en comparant janvier-février 2025 à janvier-février 2026.",
+   "Le constat principal est net : sur un an, les vues moyennes par vidéo ont baissé de 31,3 %, la portée de 28,7 % et les interactions de 31,2 %. Dans le même temps, les comptes publient beaucoup plus : +72 % de vidéos et près de +140 % d'images et de carrousels. Plus de contenus se partagent donc une attention qui, elle, n'augmente pas autant.",
+   "La vidéo reste malgré tout le format roi : elle génère environ cinq fois plus de portée et six fois plus d'interactions que les images et carrousels. Le fil « Pour toi » apporte près de 73 % des vues des vidéos, et le trafic venant des hashtags a progressé de 114 %.",
+   "Quelques leviers simples ressortent : une publication qui pose une question reçoit environ 26 % de commentaires en plus, et l'usage d'au moins un hashtag pertinent apporte près de 5 % de vues et plus de 9 % d'interactions supplémentaires. Une publication obtient 96 % de sa portée dans ses dix premiers jours ; le créneau le plus porteur se situe entre 18 h et 21 h, avec un pic à 20 h.",
+   "Tout n'est pas sombre : 16,5 % des comptes analysés ont suffisamment grandi pour passer dans la catégorie d'abonnés supérieure, une progression plus forte que sur les autres réseaux étudiés par Metricool.",
+   "Ce que ça change pour vous : publier plus ne suffit plus. L'étude conclut que la qualité, la structure de la vidéo, le bon horaire et l'interaction avec la communauté comptent davantage que le volume."
+  ],
+  "sources": [
+   {
+    "nom": "Metricool, communiqué « 2026 TikTok Study »",
+    "url": "https://metricool.com/press-release-tiktok-study-2026/"
+   },
+   {
+    "nom": "Metricool, Étude TikTok 2026 (FR)",
+    "url": "https://metricool.com/fr/etude-tiktok/"
+   }
+  ],
+  "visuel": {
+   "motif": "baisse",
+   "mot": "−31 % de vues"
+  }
+ },
+ {
+  "id": "instagram-etiquette-createur-ia-2026-05",
+  "date": "2026-05-05",
+  "categorie": "Plateformes",
+  "titre": "Instagram teste une étiquette « Créateur IA » pour les comptes",
+  "chapo": "Depuis le 4 mai, certains créateurs peuvent signaler sur leur profil qu'ils publient surtout des contenus générés par IA. L'étiquette est volontaire et ne change rien à la diffusion.",
+  "contenu": [
+   "Instagram a commencé le 4 mai 2026 à tester une étiquette « Créateur IA » destinée aux comptes qui publient principalement des contenus créés ou modifiés par intelligence artificielle.",
+   "L'étiquette s'affiche au niveau du compte : sur le profil, dans la bio et sous le nom d'utilisateur dans les publications et les Reels, y compris dans l'onglet Explorer. Elle va plus loin que la mention « Infos IA » lancée en 2024, qui indiquait seulement qu'un contenu « a pu » être réalisé avec l'IA.",
+   "Pendant ce test, l'étiquette est facultative : les créateurs qui y ont accès l'activent eux-mêmes dans les réglages de leur profil, et elle s'applique ensuite à tout le compte. Les mentions publication par publication restent possibles et, si une publication en porte une, c'est elle qui s'affiche.",
+   "Selon Instagram, s'identifier comme créateur IA ne change ni le classement, ni la diffusion, ni les recommandations : l'étiquette est purement informative. L'accès est limité le temps de recueillir des retours avant un éventuel déploiement plus large.",
+   "Le dispositif ne fait pas l'unanimité : des critiques estiment qu'un outil reposant sur la bonne volonté des créateurs ne suffira pas contre les faux contenus, et plaident pour des standards techniques de traçabilité. Le conseil de surveillance de Meta avait lui-même jugé les protections actuelles insuffisantes.",
+   "Ce que ça change pour vous : si une grande partie de vos visuels est générée par IA, afficher la mention dès maintenant est un gage de transparence vis-à-vis de votre communauté. La suite a d'ailleurs donné raison à cette prudence : depuis décembre, Meta réduit la portée des contenus IA réalistes non signalés."
+  ],
+  "sources": [
+   {
+    "nom": "Hypebeast, Instagram Is Testing Voluntary « AI Creator » Labels (5 mai 2026)",
+    "url": "https://hypebeast.com/2026/5/instagram-tests-voluntary-ai-creator-label-on-profiles"
+   },
+   {
+    "nom": "YourStory, Instagram's new AI Creator label aims to make it clearer",
+    "url": "https://yourstory.com/ai-story/instagram-ai-creator-label-test"
+   }
+  ],
+  "visuel": {
+   "motif": "ia",
+   "mot": "Étiquette Créateur IA"
+  }
+ },
+ {
+  "id": "france-televisions-youtube-2026-04",
+  "date": "2026-04-23",
+  "categorie": "Médias",
+  "titre": "France Télévisions et YouTube signent un partenariat autour de l'information",
+  "chapo": "Journaux nationaux et locaux, magazines d'enquête : des milliers d'heures de programmes du service public vont être publiées sur YouTube chaque année, peu après leur diffusion.",
+  "contenu": [
+   "Le 23 avril 2026, France Télévisions et YouTube ont annoncé un partenariat stratégique centré sur l'information. Il s'inscrit dans la stratégie « streaming first » du groupe public, qui veut toucher les publics là où ils regardent des vidéos.",
+   "Concrètement, l'intégralité des éditions d'information nationales et locales, ainsi que les principaux magazines d'actualité et d'enquête, seront publiés sur YouTube peu après leur diffusion à l'antenne. Cela représente des milliers d'heures de programmes par an.",
+   "France Télévisions organisera ces contenus en chaînes thématiques et par émission, et produira aussi des contenus originaux pensés spécialement pour la plateforme. La régie publicitaire du groupe, France TV Publicité, vendra directement ses espaces sur YouTube.",
+   "Le partenariat a aussi un volet contre la désinformation : France Télévisions déploiera l'outil de YouTube qui détecte les contenus générés par IA utilisant l'image ou l'identité d'une personne sans son accord.",
+   "Les deux groupes rappellent que YouTube compte 43 millions d'utilisateurs mensuels en France et que plus d'un utilisateur sur deux s'y informe. Les conditions financières et la durée de l'accord n'ont pas été communiquées.",
+   "Ce que ça change pour vous : pour les créateurs qui font de l'actualité ou de la vulgarisation, la concurrence des médias traditionnels sur YouTube s'intensifie. C'est aussi le signe que la plateforme est devenue un lieu central de l'information en France."
+  ],
+  "sources": [
+   {
+    "nom": "France Télévisions, communiqué du 23 avril 2026",
+    "url": "https://www.francetvpro.fr/contenu-de-presse/76878860"
+   },
+   {
+    "nom": "CB News, France Télévisions et YouTube nouent un partenariat stratégique autour de l'info",
+    "url": "https://www.cbnews.fr/medias/france-televisions-youtube-nouent-partenariat-strategique-autour-info"
+   }
+  ],
+  "visuel": {
+   "motif": "reseau",
+   "mot": "France TV x YouTube"
+  }
+ },
+ {
+  "id": "youtube-creator-partnerships-2026-03",
+  "date": "2026-03-23",
+  "categorie": "Monétisation",
+  "titre": "YouTube remplace BrandConnect par « Creator Partnerships » pour relier marques et créateurs",
+  "chapo": "Présentée aux NewFronts, la nouvelle plateforme permet aux annonceurs de chercher parmi plus de 3 millions de créateurs du Programme Partenaire, avec des suggestions faites par l'IA Gemini.",
+  "contenu": [
+   "Le 23 mars 2026, à l'occasion des NewFronts, la grande présentation annuelle aux annonceurs, YouTube a annoncé que BrandConnect, son service de mise en relation entre marques et créateurs, devient YouTube Creator Partnerships.",
+   "Côté créateurs, tout se passe dans YouTube Studio. Côté marques, la plateforme est intégrée à Google Ads et Display & Video 360, les outils publicitaires de Google. Les annonceurs peuvent y chercher parmi plus de 3 millions de créateurs membres du Programme Partenaire.",
+   "Dans les prochains mois, l'IA Gemini suggérera des créateurs aux marques en analysant notamment la ressemblance entre les audiences, les mentions spontanées de la marque dans les vidéos et la croissance des abonnés. Les marques pourront aussi constituer des listes de créateurs et, bientôt, contacter plusieurs créateurs à la fois.",
+   "Une vidéo réalisée avec un créateur pourra ensuite être « boostée », c'est-à-dire diffusée comme publicité dans les Shorts ou avant d'autres vidéos. Ce dispositif, auparavant appelé Partnership ads, devient « creator partnerships boost ».",
+   "YouTube avance plusieurs chiffres, issus de ses propres données ou d'études qu'il a commandées : les créateurs qui partagent des informations sur leur chaîne apparaissent en moyenne 60 % plus souvent dans les recherches des marques, et 40 % des vues d'une vidéo arrivent plus d'un mois après sa publication. YouTube n'a pas annoncé de changement dans la rémunération des créateurs.",
+   "Ce que ça change pour vous : si vous êtes membre du Programme Partenaire, prenez le temps de compléter les informations de votre chaîne dans l'espace partenariats de YouTube Studio. C'est ce qui vous rend visible auprès des marques qui cherchent des créateurs."
+  ],
+  "sources": [
+   {
+    "nom": "Blog YouTube, Discover a new era of brand and creator partnerships on YouTube (23 mars 2026)",
+    "url": "https://blog.youtube/news-and-events/youtube-creator-partnerships-newfronts-2026/"
+   },
+   {
+    "nom": "Tubefilter, YouTube's NewFronts presentation tells brands to bring, build and boost (26 mars 2026)",
+    "url": "https://tubefilter.com/2026/03/26/youtube-newfronts-2026-bring-build-boost/"
+   }
+  ],
+  "visuel": {
+   "motif": "contrat",
+   "mot": "Creator Partnerships"
+  }
+ },
+ {
+  "id": "youtube-detection-ressemblance-2026-03",
+  "date": "2026-03-10",
+  "categorie": "Plateformes",
+  "titre": "YouTube ouvre sa détection des deepfakes aux élus et aux journalistes",
+  "chapo": "Réservé jusqu'ici aux membres du Programme Partenaire, l'outil qui repère les vidéos imitant un visage par IA est testé auprès de responsables publics, de candidats et de journalistes.",
+  "contenu": [
+   "Le 10 mars 2026, YouTube a annoncé l'extension de son outil de « détection de ressemblance » à un groupe pilote de responsables publics, de candidats à des élections et de journalistes.",
+   "Cet outil fonctionne un peu comme Content ID pour les droits d'auteur : il parcourt les vidéos publiées à la recherche de visages simulés par IA. La personne inscrite peut consulter les correspondances trouvées et demander le retrait d'une vidéo si elle estime qu'elle enfreint les règles de YouTube.",
+   "Chaque demande est examinée au regard de la politique de confidentialité de la plateforme. La parodie et la critique politique restant protégées, toutes les vidéos signalées ne seront pas supprimées. Pour participer, il faut vérifier son identité avec un selfie et une pièce d'identité.",
+   "L'outil avait d'abord été testé avec quelques grands créateurs en avril 2025, puis lancé officiellement en octobre 2025 pour environ 4 millions de membres du Programme Partenaire. Selon YouTube, les demandes de retrait sont restées rares.",
+   "La plateforme prévoit d'aller plus loin : bloquer les vidéos litigieuses avant leur mise en ligne, et peut-être permettre de les monétiser, comme avec Content ID. Elle veut aussi étendre la détection aux voix reconnaissables et à certains personnages protégés. YouTube soutient par ailleurs aux États-Unis le projet de loi NO FAKES, qui encadrerait la reproduction de la voix et du visage par IA.",
+   "Ce que ça change pour vous : si vous êtes membre du Programme Partenaire, l'outil est déjà accessible dans YouTube Studio. C'est un bon réflexe de l'activer pour surveiller les vidéos qui utiliseraient votre visage sans votre accord."
+  ],
+  "sources": [
+   {
+    "nom": "TechCrunch, YouTube expands AI deepfake detection to politicians, government officials and journalists",
+    "url": "https://techcrunch.com/2026/03/10/youtube-expands-ai-deepfake-detection-to-politicians-government-officials-and-journalists"
+   },
+   {
+    "nom": "Blog YouTube, Expanding likeness detection to civic leaders and journalists",
+    "url": "https://blog.youtube/news-and-events/expanding-likeness-detection-civic-leaders-journalists/"
+   }
+  ],
+  "visuel": {
+   "motif": "loupe",
+   "mot": "Détection deepfakes"
+  }
+ },
+ {
+  "id": "autorite-concurrence-createurs-2026",
+  "date": "2026-02-20",
+  "categorie": "Régulation",
+  "titre": "L'Autorité de la concurrence pointe la « dépendance structurelle » des créateurs aux plateformes",
+  "chapo": "Dans un avis rendu en février, l'Autorité estime que les quelque 150 000 créateurs professionnels français dépendent fortement de YouTube, TikTok, Instagram et Twitch.",
+  "contenu": [
+   "L'Autorité de la concurrence a rendu en février 2026 un avis sur le secteur des créateurs de contenu, à l'issue d'une enquête qu'elle avait ouverte de sa propre initiative en mai 2024.",
+   "Elle estime à environ 150 000 le nombre de créateurs professionnels actifs en France. YouTube, TikTok, Instagram et Twitch concentrent l'essentiel de leur audience et de leurs revenus. L'Autorité parle de « dépendance structurelle » : pour les créateurs, ces plateformes sont incontournables, alors qu'ils ne représentent qu'une part marginale des revenus de celles-ci.",
+   "Ce déséquilibre se traduit concrètement : les plateformes fixent seules les règles de rémunération, les conditions d'accès à la monétisation et la visibilité des contenus. L'Union des métiers de l'influence et des créateurs de contenus (Umicc) a notamment dénoncé des contenus et des comptes sanctionnés sans explication claire.",
+   "Pour mener son enquête, l'Autorité a entendu des représentants des plateformes ainsi que de grands créateurs, dont Squeezie, Maghla, EnjoyPhoenix, HugoDécrypte et Inoxtag.",
+   "Elle pointe aussi un risque émergent : que les algorithmes favorisent les contenus générés par IA ou ceux jugés plus rentables pour la plateforme. Elle souhaite que les contenus générés par IA soient clairement identifiés. Côté publicité, l'imprévisibilité des revenus pousse les créateurs vers les partenariats avec les marques, où le rapport de force reste défavorable, surtout pour les audiences modestes.",
+   "L'Autorité recommande aux plateformes davantage de transparence sur la rémunération des créateurs, le fonctionnement de leurs algorithmes et leur modération. Il s'agit d'un avis : il ne fixe ni obligation, ni calendrier, ni sanction.",
+   "Ce que ça change pour vous : rien d'immédiat, mais cet avis donne un appui officiel aux créateurs qui réclament des règles plus claires, et pourrait inspirer de futures mesures en France ou en Europe."
+  ],
+  "sources": [
+   {
+    "nom": "KultureGeek",
+    "url": "https://kulturegeek.fr/news-347538/createurs-contenus-youtube-twitch-tiktok-lautorite-concurrence-pointe-dependance"
+   }
+  ],
+  "visuel": {
+   "motif": "balance",
+   "mot": "Avis du régulateur"
+  }
+ }
 ]
