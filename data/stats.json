@@ -1,0 +1,94 @@
+{
+  "_aide": "Modifie les chiffres puis enregistre : le site les affiche automatiquement. Nombres sans espaces ni points. 'membres' = créateurs + talents. 'audience_date' = date de référence du total d'abonnés. Le nombre de membres connectés est calculé automatiquement selon le jour et l'heure. 'pages' regroupe les chiffres affichés en haut des autres pages. 'prochain_evenement' : date au format AAAA-MM-JJTHH:MM (heure de Paris) ; le bandeau disparaît tout seul une fois la date passée.",
+  "membres": 207,
+  "createurs": 116,
+  "talents_total": 91,
+  "audience_cumulee": 1116437,
+  "audience_date": "2026-11-30",
+  "salons_actifs": 19,
+  "pays": 8,
+  "sujets_forum": 1114,
+  "partenariats_conclus": 47,
+  "thematiques": {
+    "gaming": 22,
+    "lifestyle": 14,
+    "science": 11,
+    "musique": 9,
+    "sport": 9,
+    "business": 8,
+    "voyage": 8,
+    "actu": 7,
+    "cuisine": 7,
+    "cinema": 6,
+    "survie": 6,
+    "education": 5,
+    "design": 4
+  },
+  "talents": {
+    "miniatures": 18,
+    "photo": 12,
+    "montage": 17,
+    "motion": 8,
+    "moderation": 10,
+    "son": 5,
+    "com": 10,
+    "ecriture": 4,
+    "dev": 3,
+    "voix": 2,
+    "juridique": 2
+  },
+  "mise_a_jour": "2026-12-05",
+  "projets_en_cours": 28,
+  "trophees_youtube": 4,
+  "prochain_evenement": {
+    "type": "Live privé",
+    "titre": "AMA : la fiscalité des créateurs en Europe",
+    "date": "2026-12-10T20:00:00+01:00",
+    "lieu": "en ligne"
+  },
+  "pages": {
+    "evenements": {
+      "lives_par_an": 36,
+      "replays": 88,
+      "villes": 4
+    },
+    "projets": {
+      "membres_impliques": 64,
+      "presentes": 6
+    },
+    "materiel": {
+      "equipements": 184,
+      "preteurs": 61,
+      "prets_trimestre": 37
+    },
+    "annuaire": {
+      "talents": 91,
+      "metiers": 11,
+      "pays": 8
+    },
+    "masterclass": {
+      "masterclass": 46,
+      "themes": 12,
+      "intervenants": 31
+    },
+    "boite_a_outils": {
+      "modeles": 74,
+      "categories": 9,
+      "juristes": 2
+    },
+    "revues": {
+      "revues_rendues": 312,
+      "relecteurs": 3,
+      "delai_jours": 5
+    },
+    "studios": {
+      "lieux": 14,
+      "en_france": 8,
+      "ailleurs": 6
+    },
+    "calendrier": {
+      "dates": 128,
+      "collabs": 23
+    }
+  }
+}

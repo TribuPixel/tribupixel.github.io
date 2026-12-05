@@ -1,0 +1,5 @@
+# Seule la page d'accueil est destinée aux moteurs de recherche :
+# toutes les autres pages portent la balise « noindex ».
+User-agent: *
+Allow: /
+Sitemap: https://tribupixel.com/sitemap.xml
