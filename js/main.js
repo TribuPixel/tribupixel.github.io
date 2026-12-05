@@ -105,6 +105,7 @@ function renderFooter() {
       </div>
       <div class="footer-bottom">
         <span>© 2015–${year} ${SITE.name}. ${span("footer.rights")}</span>
+        <span class="footer-online"><span class="dot"></span><b data-stat="membres_en_ligne">9</b> ${span("home.online")}</span>
         <span class="footer-note">${span("footer.note")} <a href="mentions-legales.html" style="text-decoration:underline">${span("footer.more")}</a></span>
       </div>
     </div>`;
