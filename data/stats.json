@@ -1,8 +1,8 @@
 {
   "_aide": "Modifie les chiffres puis enregistre : le site les affiche automatiquement. Nombres sans espaces ni points. 'membres' = créateurs + talents. 'audience_date' = date de référence du total d'abonnés. Le nombre de membres connectés est calculé automatiquement selon le jour et l'heure. 'pages' regroupe les chiffres affichés en haut des autres pages. 'prochain_evenement' : date au format AAAA-MM-JJTHH:MM (heure de Paris) ; le bandeau disparaît tout seul une fois la date passée.",
-  "membres": 207,
+  "membres": 307,
   "createurs": 116,
-  "talents_total": 91,
+  "talents_total": 191,
   "audience_cumulee": 1116437,
   "audience_date": "2026-11-30",
   "salons_actifs": 19,
@@ -37,7 +37,7 @@
     "voix": 2,
     "juridique": 2
   },
-  "mise_a_jour": "2026-12-05",
+  "mise_a_jour": "2026-11-30",
   "projets_en_cours": 28,
   "trophees_youtube": 4,
   "prochain_evenement": {
@@ -62,7 +62,7 @@
       "prets_trimestre": 37
     },
     "annuaire": {
-      "talents": 91,
+      "talents": 191,
       "metiers": 11,
       "pays": 8
     },
