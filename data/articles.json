@@ -1,5 +1,35 @@
 [
  {
+  "id": "synthid-c2pa-2026-12",
+  "date": "2026-12-10",
+  "categorie": "Outils",
+  "titre": "Google vérifie désormais les « Content Credentials » dans son détecteur d'IA",
+  "chapo": "Le 10 décembre, Google a élargi SynthID Detector : l'outil lit maintenant les certificats d'origine C2PA des images, vidéos et sons, en plus de ses propres filigranes invisibles.",
+  "contenu": [
+   "Le 10 décembre 2026, Google a annoncé une mise à jour de SynthID Detector, son outil qui permet de vérifier si un fichier a été créé avec l'IA. Il contrôle désormais aussi les « Content Credentials », ces informations d'origine au standard C2PA que certains logiciels et appareils ajoutent aux fichiers.",
+   "Jusqu'ici, le détecteur cherchait surtout les filigranes SynthID, des marques invisibles posées par les outils de Google et de ses partenaires. En réunissant les deux vérifications au même endroit, Google veut donner plus de contexte sur l'origine d'un contenu en une seule analyse.",
+   "La vérification fonctionne pour les images, les vidéos et les fichiers audio envoyés dans l'outil. Côté filigranes, Google cite comme partenaires OpenAI, NVIDIA, Kakao et Apple, et annonce l'arrivée de HeyGen, spécialiste des vidéos avec avatars IA. L'entreprise affirme avoir marqué plus de 180 milliards d'images et de vidéos depuis 2023.",
+   "Pour les professionnels, Google Cloud ouvre en parallèle l'API Verify AI, qui combine la lecture C2PA et une détection plus large des images IA. Cette API est disponible pour tous, mais seulement pour les images à ce stade.",
+   "Plusieurs points restent flous : Google ne détaille ni la fiabilité de la détection, ni les pays où l'outil est accessible, ni le prix de l'API. Et l'absence de filigrane ou de certificat ne prouve pas qu'un contenu est authentique : beaucoup d'outils n'en ajoutent pas, et ces informations peuvent disparaître lors d'un export.",
+   "Cette annonce s'inscrit dans un mouvement général : les plateformes demandent de plus en plus d'étiqueter les contenus IA, comme Meta depuis le 2 décembre pour les contenus réalistes.",
+   "Ce que ça change pour vous : avant de réutiliser une image ou un extrait trouvé en ligne, passez-le dans un outil de vérification. Et pour vos propres créations, gardez les fichiers d'origine : si une plateforme vous soupçonne à tort d'utiliser l'IA, ils vous aideront à le prouver."
+  ],
+  "sources": [
+   {
+    "nom": "Google, blog officiel : nouvelles fonctions de SynthID Detector (10 décembre 2026)",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+   },
+   {
+    "nom": "Wisevoter, Google Adds Content Credentials Checks to SynthID Detector (10 décembre 2026)",
+    "url": "https://wisevoter.com/world/2026/12/10/google-synthid-detector-content-credentials"
+   }
+  ],
+  "visuel": {
+   "motif": "loupe",
+   "mot": "Origine vérifiée"
+  }
+ },
+ {
   "id": "meta-ia-non-etiquetee-2026-12",
   "date": "2026-12-04",
   "categorie": "Plateformes",
@@ -27,6 +57,74 @@
   "visuel": {
    "motif": "ia",
    "mot": "Étiquette IA"
+  }
+ },
+ {
+  "id": "twitch-nouveau-pdg-2026-12",
+  "date": "2026-12-03",
+  "categorie": "Plateformes",
+  "titre": "Twitch change de patron : Stephen Gillett remplacera Dan Clancy en janvier",
+  "chapo": "Après sept ans chez Twitch, Dan Clancy quitte la direction. Son successeur, l'ancien président du conseil d'administration de Discord, promet de commencer par écouter les streamers.",
+  "contenu": [
+   "Le 3 décembre 2026, Twitch a annoncé que Stephen Gillett deviendrait son nouveau directeur général en janvier 2027. Il succède à Dan Clancy, qui a fait savoir la veille qu'il quittait ce poste après sept ans dans l'entreprise.",
+   "Dan Clancy avait pris la tête de la plateforme de streaming, propriété d'Amazon, dans une période agitée, marquée par des changements sur le partage des revenus et des économies. Selon l'équipe de communication de Twitch, son départ n'est pas lié aux résultats : la plateforme sortirait même de sa meilleure année financière depuis son rachat par Amazon en 2014.",
+   "Dans un message à ses équipes, Dan Clancy explique vouloir consacrer plus de temps à ses autres passions. Il reste en place jusqu'à l'arrivée de son successeur pour assurer la transition, et dit vouloir streamer davantage.",
+   "Stephen Gillett a été pendant six ans président du conseil d'administration de Discord et dirige Verily, une société de santé spécialisée dans les données et l'IA. Il quittera ces deux fonctions. Joueur passionné, il dit tester déjà le nouvel outil de streaming de Twitch qui fonctionne directement dans le navigateur.",
+   "Il annonce que sa première mission sera d'écouter : être présent dans les lives, les chats et les serveurs communautaires des créateurs, puis partager ce qu'il aura entendu. Il cite les contenus hors jeu vidéo (discussions, musique, sport, art) comme un moteur de croissance pour la plateforme.",
+   "Aucun changement concret de règles ou de rémunération n'a été annoncé à ce stade. Sa feuille de route ne sera connue qu'après sa prise de fonction début 2027.",
+   "Ce que ça change pour vous : rien dans l'immédiat. Mais si vous streamez sur Twitch, c'est le bon moment pour formuler clairement ce qui vous gêne ou vous aiderait (outils, monétisation, découverte) : le nouveau patron dit vouloir recueillir l'avis des créateurs dès janvier."
+  ],
+  "sources": [
+   {
+    "nom": "Beebom, Twitch Hires Discord Chairman Stephen Gillett as New CEO (4 décembre 2026)",
+    "url": "https://beebom.com/twitch-hires-discord-chairman-stephen-gillett-as-new-ceo/"
+   },
+   {
+    "nom": "The Publish Press, Meet Twitch's New CEO (4 décembre 2026)",
+    "url": "https://news.thepublishpress.com/p/dan-clancy-steps-down-as-twitch-ceo"
+   }
+  ],
+  "visuel": {
+   "motif": "live",
+   "mot": "Nouveau patron"
+  }
+ },
+ {
+  "id": "arcom-createurs-presidentielle-2026-12",
+  "date": "2026-12-03",
+  "categorie": "Droit",
+  "titre": "Présidentielle 2027 : l'Arcom précise ses règles pour les créateurs, la contestation grandit",
+  "chapo": "Le régulateur français veut appliquer l'équité puis l'égalité entre candidats aux créateurs d'information les plus suivis. Début décembre, il a promis la « pédagogie », tandis qu'une tribune dénonce une atteinte à la liberté éditoriale.",
+  "contenu": [
+   "Le 19 novembre 2026, l'Arcom a annoncé que certains créateurs de contenu devraient respecter des règles de pluralisme pendant la campagne présidentielle de 2027, comme les télévisions et les radios. Le 2 décembre, son président a publié un texte pour préciser l'application de ces règles, et le 3 décembre une tribune collective de créateurs les a contestées.",
+   "Le régulateur s'appuie sur la loi de 1962 sur l'élection présidentielle et estime qu'une chaîne vidéo peut être un service audiovisuel. Seuls les créateurs les plus suivis sont visés : ceux qui traitent régulièrement la campagne, avec une activité professionnalisée et des audiences très élevées, de l'ordre du million de vues par vidéo. L'Arcom parle d'un peu moins d'une dizaine de chaînes.",
+   "Le calendrier est progressif : un traitement honnête de la campagne dès janvier, l'équité entre candidats à partir du 16 mars 2027, puis l'égalité stricte du temps de parole à l'approche du premier tour. Les simples avis ponctuels, les podcasts audio et les comptes des candidats ne sont pas concernés.",
+   "L'Arcom promet de ne pas surveiller ces chaînes en continu : elle agira surtout après des signalements, privilégiera le dialogue et n'envisage pas de sanction financière dans l'immédiat. Les sanctions prévues pour l'audiovisuel restent toutefois possibles.",
+   "La contestation reste forte. Dans une tribune publiée le 3 décembre dans l'Humanité et relayée par la Ligue des droits de l'Homme, des créateurs jugent le critère de « large audience » flou et demandent que le Parlement débatte de toute nouvelle obligation. Des juristes doutent aussi de la base légale.",
+   "On ne sait pas encore si une contestation en justice sera lancée, ni comment l'Arcom traitera les premiers signalements.",
+   "Ce que ça change pour vous : si vous parlez d'actualité politique, même avec une audience bien plus modeste, prenez l'habitude de varier les points de vue et de garder une trace de vos invitations aux différents camps. Ces règles ne visent que quelques très grosses chaînes, mais elles donnent le ton pour toute la campagne."
+  ],
+  "sources": [
+   {
+    "nom": "Télésatellite, l'Arcom précise les règles de pluralisme imposées aux créateurs (3 décembre 2026)",
+    "url": "https://www.telesatellite.com/actu/70363-presidentielle-2027-arcom-precise-les-regles-de-pluralisme-imposees-aux-createurs.html"
+   },
+   {
+    "nom": "L'ADN, Présidentielle 2027 : l'Arcom sort le chronomètre (1er décembre 2026)",
+    "url": "https://www.ladn.eu/media-mutants/presidentielle-2027-larcom-sort-le-chronometre-les-createurs-sortent-les-griffes/"
+   },
+   {
+    "nom": "Public Sénat, jusqu'où l'Arcom peut-elle réguler les créateurs de contenus politiques ? (23 novembre 2026)",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-jusquou-larcom-peut-elle-reguler-les-createurs-de-contenus-politiques"
+   },
+   {
+    "nom": "LDH, tribune « L'Arcom doit respecter la liberté éditoriale des créateurs » (3 décembre 2026)",
+    "url": "https://www.ldh-france.org/3-decembre-2026-tribune-collective-larcom-doit-respecter-la-liberte-editoriale-des-creatrices-et-createurs-de-contenu-publiee-dans-lhumanite/"
+   }
+  ],
+  "visuel": {
+   "motif": "balance",
+   "mot": "Pluralisme"
   }
  },
  {

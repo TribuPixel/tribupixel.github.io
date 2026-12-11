@@ -41,10 +41,10 @@
   "projets_en_cours": 28,
   "trophees_youtube": 4,
   "prochain_evenement": {
-    "type": "Live privé",
-    "titre": "AMA : la fiscalité des créateurs en Europe",
-    "date": "2026-12-10T20:00:00+01:00",
-    "lieu": "en ligne"
+    "type": "Rencontre",
+    "titre": "Soirée des membres à Paris",
+    "date": "2026-12-19T19:30:00+01:00",
+    "lieu": "Paris"
   },
   "pages": {
     "evenements": {
